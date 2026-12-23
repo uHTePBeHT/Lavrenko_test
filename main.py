@@ -1,2 +1,2 @@
 print("Hello")
-print("Local changes")
+print("Remote developer changes")
